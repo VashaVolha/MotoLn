@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Unpublished demonstration: page meta carries noindex. Do not block that directive.
